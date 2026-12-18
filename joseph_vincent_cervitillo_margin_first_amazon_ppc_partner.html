@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joseph Vincent Cervitillo (Shūchū 集中) | Amazon PPC &amp; Margin Protection</title>
+  <meta name="description" content="Stop losing Amazon profit to wasted clicks. Direct, hands-on Amazon PPC management built for lean, steady, and profitable growth.">
+
+  <!-- Google Fonts: Plus Jakarta Sans (Display), Inter (Body), Noto Serif JP (Kanji Watermark) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+JP:wght@700;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#070b14',
+              900: '#0b1120',
+              850: '#0f172a',
+              800: '#131d36',
+            },
+            cyanx: '#38bdf8',
+            emeraldstat: '#34d399',
+            coralstat: '#fb7185',
+            brandOrangeStart: '#ff5e00',
+            brandOrangeEnd: '#ff8800',
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            kanji: ['"Noto Serif JP"', 'serif'],
+          },
+          boxShadow: {
+            'cyan-glow': '0 0 40px -10px rgba(56, 189, 248, 0.35)',
+            'orange-glow': '0 10px 30px -8px rgba(255, 94, 0, 0.55)',
+            'card-subtle': '0 20px 50px -20px rgba(0, 0, 0, 0.65)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Calendly Widget Script (Loads automatically once your link is added) -->
+  <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    body {
+      background-color: #070b14;
+      color: #e2e8f0;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Subtle Cyan Radial Grid Texture for Hero */
+    .hero-grid-bg {
+      background-color: #070b14;
+      background-image:
+        radial-gradient(ellipse 75% 55% at 50% 20%, rgba(56, 189, 248, 0.14), transparent 70%),
+        linear-gradient(to right, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
+      background-size: 100% 100%, 48px 48px, 48px 48px;
+      background-position: center top, center center, center center;
+    }
+
+    /* Crisp Slate Surface Cards */
+    .slate-card {
+      background: linear-gradient(180deg, rgba(19, 29, 54, 0.85) 0%, rgba(15, 23, 42, 0.96) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .slate-card:hover {
+      border-color: rgba(56, 189, 248, 0.32);
+      box-shadow: 0 20px 45px -18px rgba(56, 189, 248, 0.16);
+      transform: translateY(-3px);
+    }
+
+    /* Vibrant Orange Gradient Pill CTA */
+    .btn-orange-cta {
+      background: linear-gradient(95deg, #ff5e00 0%, #ff8800 100%);
+      box-shadow: 0 10px 28px -8px rgba(255, 94, 0, 0.55);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, filter 0.25s ease;
+    }
+
+    .btn-orange-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 36px -8px rgba(255, 115, 0, 0.72);
+      filter: brightness(1.06);
+    }
+
+    .btn-orange-cta:active {
+      transform: translateY(0px);
+    }
+
+    /* Glowing Japanese Kanji Watermark */
+    .kanji-glow {
+      font-family: 'Noto Serif JP', serif;
+      color: rgba(56, 189, 248, 0.10);
+      text-shadow:
+        0 0 40px rgba(56, 189, 248, 0.28),
+        0 0 90px rgba(56, 189, 248, 0.15);
+      user-select: none;
+      pointer-events: none;
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 80ms; }
+    .reveal-delay-2 { transition-delay: 160ms; }
+    .reveal-delay-3 { transition-delay: 240ms; }
+
+    /* Custom Range Slider */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: rgba(255, 255, 255, 0.1);
+      height: 6px;
+      border-radius: 999px;
+      outline: none;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #38bdf8;
+      border: 2px solid #070b14;
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.75);
+      cursor: pointer;
+    }
+
+    /* Subtle Custom Scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #070b14; }
+    ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #38bdf8; }
+  </style>
+</head>
+<body class="antialiased selection:bg-cyanx/30 selection:text-white">
+
+  <!-- =====================================================================
+       STICKY NAVIGATION BAR (BUYER-DECISION FLOW)
+       ===================================================================== -->
+  <header id="navbar" class="sticky top-0 z-40 w-full border-b border-white/[0.08] bg-navy-950/85 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <!-- JV Brand Logo -->
+      <a href="#home" class="group flex items-center gap-3 rounded-xl focus:outline-none focus:ring-2 focus:ring-cyanx/60">
+        <div class="relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-cyanx/40 bg-white p-1 shadow-cyan-glow transition-transform duration-300 group-hover:scale-105">
+          <img
+            src="JVC (5).png"
+            alt="JV Logo"
+            class="h-full w-full object-contain"
+            onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+          >
+          <span class="hidden font-display text-sm font-extrabold tracking-tight text-navy-950">JV</span>
+        </div>
+        <div class="leading-tight">
+          <span class="block font-display text-sm font-extrabold tracking-wider text-white">JV <span class="text-cyanx">• 集中</span></span>
+          <span class="block text-[11px] font-medium tracking-wide text-slate-400">Amazon Margin Protection</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links (Mapped to the Buyer's Mental Checklist) -->
+      <nav class="hidden items-center gap-1 md:flex" aria-label="Primary">
+        <a href="#risks" class="rounded-lg px-3.5 py-2 text-sm font-medium text-slate-300 transition hover:bg-white/[0.05] hover:text-cyanx">Risks You Avoid</a>
+        <a href="#approval" class="rounded-lg px-3.5 py-2 text-sm font-medium text-slate-300 transition hover:bg-white/[0.05] hover:text-cyanx">Internal Approval</a>
+        <a href="#offer" class="rounded-lg px-3.5 py-2 text-sm font-medium text-slate-300 transition hover:bg-white/[0.05] hover:text-cyanx">The Offer</a>
+        <a href="#calculator" class="rounded-lg px-3.5 py-2 text-sm font-medium text-slate-300 transition hover:bg-white/[0.05] hover:text-cyanx">Leak Calculator</a>
+        <a href="#proof" class="rounded-lg px-3.5 py-2 text-sm font-medium text-slate-300 transition hover:bg-white/[0.05] hover:text-cyanx">Outcomes</a>
+      </nav>
+
+      <!-- Desktop CTA & Mobile Menu Toggle -->
+      <div class="flex items-center gap-3">
+        <a href="#book-call" class="btn-orange-cta hidden items-center gap-2.5 rounded-full py-2 pl-5 pr-2 text-sm font-bold text-white sm:inline-flex">
+          <span>Book Margin Diagnostic</span>
+          <span class="flex h-7 w-7 items-center justify-center rounded-full bg-white/20 text-base font-extrabold leading-none text-white">»</span>
+        </a>
+
+        <button id="mobile-menu-btn" type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-navy-850 text-slate-200 transition hover:border-cyanx/40 hover:text-cyanx md:hidden" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg id="menu-icon-open" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg id="menu-icon-close" class="hidden h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden border-t border-white/[0.08] bg-navy-900/95 px-4 pb-6 pt-3 backdrop-blur-xl md:hidden">
+      <div class="flex flex-col space-y-1">
+        <a href="#risks" class="mobile-nav-link rounded-xl px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/[0.06] hover:text-cyanx">Risks You Avoid</a>
+        <a href="#approval" class="mobile-nav-link rounded-xl px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/[0.06] hover:text-cyanx">Internal Approval</a>
+        <a href="#offer" class="mobile-nav-link rounded-xl px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/[0.06] hover:text-cyanx">The Offer</a>
+        <a href="#calculator" class="mobile-nav-link rounded-xl px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/[0.06] hover:text-cyanx">Leak Calculator</a>
+        <a href="#proof" class="mobile-nav-link rounded-xl px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/[0.06] hover:text-cyanx">Outcomes</a>
+        <div class="pt-3">
+          <a href="#book-call" class="mobile-nav-link btn-orange-cta flex w-full items-center justify-center gap-2.5 rounded-full py-3 pl-6 pr-3 text-sm font-bold text-white">
+            <span>Book Margin Diagnostic</span>
+            <span class="flex h-7 w-7 items-center justify-center rounded-full bg-white/20 text-base font-extrabold leading-none">»</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         HERO SECTION — ENGINEERED AROUND THE BUYER'S DECISION MOMENT
+         ===================================================================== -->
+    <section id="home" class="hero-grid-bg relative overflow-hidden pb-20 pt-12 sm:pb-24 sm:pt-16 lg:pt-20">
+      <div class="pointer-events-none absolute -top-24 left-1/2 h-96 w-[38rem] -translate-x-1/2 rounded-full bg-cyanx/10 blur-3xl"></div>
+
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
+
+          <!-- Left Column: Decision-First Positioning -->
+          <div class="reveal text-center lg:col-span-7 lg:text-left">
+            <div class="inline-flex items-center gap-2 rounded-full border border-cyanx/30 bg-navy-850/90 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-cyanx shadow-cyan-glow">
+              <span class="h-2 w-2 rounded-full bg-emeraldstat animate-pulse"></span>
+              <span>For Growing Amazon FBA &amp; Brand Owners</span>
+            </div>
+
+            <h1 class="mt-6 font-display text-3xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-[3.25rem]">
+              Turn Wasted Amazon Ad Spend Into <span class="text-cyanx">Steady Net Profit</span>.
+            </h1>
+
+            <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg lg:mx-0">
+              Every click should earn its keep. You work directly with a dedicated Amazon PPC specialist who treats your ad budget like his own, cuts wasted spend, protects your margins, and keeps your numbers easy to read.
+            </p>
+
+            <!-- Primary & Secondary Frictionless CTAs -->
+            <div class="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start">
+              <a href="#book-call" class="btn-orange-cta inline-flex w-full items-center justify-center gap-3 rounded-full py-3.5 pl-7 pr-3 text-base font-bold text-white sm:w-auto">
+                <span>Book 30-Min Margin Diagnostic</span>
+                <span class="flex h-8 w-8 items-center justify-center rounded-full bg-white/20 text-lg font-extrabold leading-none">»</span>
+              </a>
+              <a href="#approval" class="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/15 bg-navy-850/80 px-6 py-3.5 text-sm font-semibold text-slate-200 transition hover:border-cyanx/50 hover:text-cyanx sm:w-auto">
+                <span>Get Partner Approval Brief</span>
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Micro Risk-Reversal Strip -->
+            <div class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-medium text-slate-400 lg:justify-start">
+              <span class="inline-flex items-center gap-1.5">
+                <span class="text-emeraldstat">✓</span> No long-term contracts
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <span class="text-emeraldstat">✓</span> No % of ad spend fees
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <span class="text-emeraldstat">✓</span> 100% direct hands-on management
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Column: Glowing Kanji (集中) + Executive Portrait Card -->
+          <div class="reveal reveal-delay-1 relative flex flex-col items-center justify-center lg:col-span-5">
+            <!-- Glowing Kanji Watermark -->
+            <div class="kanji-glow absolute inset-0 flex items-center justify-center text-[9rem] font-black leading-none tracking-widest sm:text-[12rem]" aria-hidden="true">
+              集中
+            </div>
+
+            <!-- Portrait Frame + Trust Snapshot -->
+            <div class="relative z-10 flex flex-col items-center">
+              <div class="relative h-56 w-56 overflow-hidden rounded-full border-2 border-cyanx/45 bg-gradient-to-tr from-cyanx/30 via-navy-900 to-fuchsia-500/30 p-1.5 shadow-[0_0_65px_-12px_rgba(56,189,248,0.45)] sm:h-64 sm:w-64">
+                <div class="relative flex h-full w-full items-center justify-center overflow-hidden rounded-full bg-[#12131f]">
+                  <!-- Linked directly to your uploaded portrait file; falls back gracefully if viewed without local assets -->
+                  <img
+                    id="hero-portrait"
+                    src="Untitled design (32).png"
+                    alt="Joseph Vincent Cervitillo, Amazon PPC and Margin Specialist"
+                    class="h-full w-full object-cover object-top"
+                    onerror="this.classList.add('hidden'); document.getElementById('portrait-fallback').classList.remove('hidden');"
+                  >
+                  <!-- Clean Executive Monogram Fallback (Only shown if local image file isn't in the same folder) -->
+                  <div id="portrait-fallback" class="hidden flex-col items-center justify-center text-center px-4 flex">
+                    <span class="font-display text-5xl font-extrabold tracking-tight text-white">JV</span>
+                    <span class="mt-1 text-xs font-semibold uppercase tracking-[0.2em] text-cyanx">Shūchū • 集中</span>
+                    <label for="portrait-upload" class="mt-3 cursor-pointer rounded-full border border-cyanx/35 bg-cyanx/10 px-3 py-1 text-[11px] font-medium text-cyanx transition hover:bg-cyanx/20">
+                      + Preview Your Photo
+                    </label>
+                    <input id="portrait-upload" type="file" accept="image/*" class="hidden">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Operator Accountability Card -->
+              <div class="slate-card -mt-5 w-full max-w-sm rounded-2xl p-4 shadow-card-subtle backdrop-blur-xl">
+                <div class="flex items-center justify-between border-b border-white/[0.08] pb-3">
+                  <div>
+                    <p class="font-display text-sm font-bold text-white">Joseph Vincent Cervitillo</p>
+                    <p class="text-xs text-slate-400">Dedicated Amazon PPC &amp; Margin Specialist</p>
+                  </div>
+                  <span class="rounded-full border border-emeraldstat/30 bg-emeraldstat/10 px-2.5 py-1 text-[11px] font-semibold text-emeraldstat">
+                    2 Spots Open
+                  </span>
+                </div>
+                <div class="mt-3 grid grid-cols-3 gap-2 text-center">
+                  <div class="rounded-lg bg-navy-950/70 p-2">
+                    <p class="font-display text-sm font-extrabold text-cyanx">TACoS</p>
+                    <p class="text-[10px] text-slate-400">Profit-Led KPI</p>
+                  </div>
+                  <div class="rounded-lg bg-navy-950/70 p-2">
+                    <p class="font-display text-sm font-extrabold text-emeraldstat">100%</p>
+                    <p class="text-[10px] text-slate-400">Hands-On Focus</p>
+                  </div>
+                  <div class="rounded-lg bg-navy-950/70 p-2">
+                    <p class="font-display text-sm font-extrabold text-white">30-Day</p>
+                    <p class="text-[10px] text-slate-400">Accountability</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 2: THE RISKS YOU AVOID (WHY BRANDS HESITATE TO HIRE)
+         ===================================================================== -->
+    <section id="risks" class="border-t border-white/[0.06] bg-navy-900/40 py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.22em] text-coralstat">The Real Cost of the Wrong Hire</p>
+          <h2 class="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+            4 Expensive Risks You Avoid Before Signing Anything
+          </h2>
+          <p class="mt-4 text-base leading-relaxed text-slate-300">
+            Most Amazon sellers don't hesitate because they doubt PPC works. They hesitate because they've been burned before. Here is how I protect your account from day one.
+          </p>
+        </div>
+
+        <div class="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2">
+          <!-- Risk 1 -->
+          <div class="reveal slate-card rounded-2xl p-6 sm:p-7">
+            <div class="flex items-start justify-between gap-4">
+              <span class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-coralstat/30 bg-coralstat/10 font-display text-sm font-extrabold text-coralstat">01</span>
+              <span class="rounded-full border border-coralstat/25 bg-coralstat/10 px-3 py-1 text-[11px] font-semibold text-coralstat">No Set-and-Forget</span>
+            </div>
+            <h3 class="mt-4 font-display text-xl font-bold text-white">Paying Retainers Just to Be Put on Autopilot</h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-400">
+              Growing accounts often get pushed onto generic software rules, recycled templates, and once-a-month check-ins. That leaves wasted ad spend running unchecked for weeks.
+            </p>
+            <div class="mt-4 rounded-xl border border-emeraldstat/20 bg-emeraldstat/[0.06] p-3.5 text-xs leading-relaxed text-slate-200">
+              <strong class="text-emeraldstat">How I Handle It:</strong> I keep my client list intentionally small (<em>Shūchū 集中</em>). I review every search term report, bid change, and negative keyword myself. Nothing is left on autopilot.
+            </div>
+          </div>
+
+          <!-- Risk 2 -->
+          <div class="reveal reveal-delay-1 slate-card rounded-2xl p-6 sm:p-7">
+            <div class="flex items-start justify-between gap-4">
+              <span class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-coralstat/30 bg-coralstat/10 font-display text-sm font-extrabold text-coralstat">02</span>
+              <span class="rounded-full border border-coralstat/25 bg-coralstat/10 px-3 py-1 text-[11px] font-semibold text-coralstat">No Vanity ROAS</span>
+            </div>
+            <h3 class="mt-4 font-display text-xl font-bold text-white">High Ad Revenue That Quietly Eats Your Margin</h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-400">
+              Percentage-of-ad-spend pricing rewards spending more, not earning more. It's easy to inflate ROAS by bidding heavily on branded terms you would have won organically anyway.
+            </p>
+            <div class="mt-4 rounded-xl border border-emeraldstat/20 bg-emeraldstat/[0.06] p-3.5 text-xs leading-relaxed text-slate-200">
+              <strong class="text-emeraldstat">How I Handle It:</strong> I separate Branded and Non-Branded campaigns cleanly and set ACoS and TACoS targets based on your actual product costs and margins.
+            </div>
+          </div>
+
+          <!-- Risk 3 -->
+          <div class="reveal slate-card rounded-2xl p-6 sm:p-7">
+            <div class="flex items-start justify-between gap-4">
+              <span class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-coralstat/30 bg-coralstat/10 font-display text-sm font-extrabold text-coralstat">03</span>
+              <span class="rounded-full border border-coralstat/25 bg-coralstat/10 px-3 py-1 text-[11px] font-semibold text-coralstat">Organic Rank Protected</span>
+            </div>
+            <h3 class="mt-4 font-display text-xl font-bold text-white">Slashing ACoS Too Fast and Hurting Best Sellers</h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-400">
+              Aggressive bid cuts make an ACoS report look great for two weeks. Right after that, sales velocity drops, organic rankings slip off Page 1, and total revenue dips the next month.
+            </p>
+            <div class="mt-4 rounded-xl border border-emeraldstat/20 bg-emeraldstat/[0.06] p-3.5 text-xs leading-relaxed text-slate-200">
+              <strong class="text-emeraldstat">How I Handle It:</strong> I follow a "Do No Harm" rule. I cut zero-conversion search terms first while protecting converting keywords that hold your organic rank.
+            </div>
+          </div>
+
+          <!-- Risk 4 -->
+          <div class="reveal reveal-delay-1 slate-card rounded-2xl p-6 sm:p-7">
+            <div class="flex items-start justify-between gap-4">
+              <span class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-coralstat/30 bg-coralstat/10 font-display text-sm font-extrabold text-coralstat">04</span>
+              <span class="rounded-full border border-coralstat/25 bg-coralstat/10 px-3 py-1 text-[11px] font-semibold text-coralstat">No Lock-In Contracts</span>
+            </div>
+            <h3 class="mt-4 font-display text-xl font-bold text-white">Stuck in a 6-Month Retainer With Confusing Reports</h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-400">
+              Nothing is more frustrating than being locked into a long contract while staring at a 20-page spreadsheet that still doesn't answer one simple question: <em>"Are we actually making money?"</em>
+            </p>
+            <div class="mt-4 rounded-xl border border-emeraldstat/20 bg-emeraldstat/[0.06] p-3.5 text-xs leading-relaxed text-slate-200">
+              <strong class="text-emeraldstat">How I Handle It:</strong> Month-to-month terms, full ownership of your ad data, and a simple 1-page weekly scorecard with a quick 5-minute Loom update.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 3: REVERSE-ENGINEERED FOR INTERNAL CLIENT APPROVAL
+         ===================================================================== -->
+    <section id="approval" class="border-t border-white/[0.06] py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 items-start gap-12 lg:grid-cols-12">
+
+          <!-- Left Column: Stakeholder Objection Matrix -->
+          <div class="reveal lg:col-span-7">
+            <p class="text-xs font-bold uppercase tracking-[0.22em] text-cyanx">Clear Answers Upfront</p>
+            <h2 class="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+              Easy to Approve, Solo or With a Partner
+            </h2>
+            <p class="mt-4 text-base leading-relaxed text-slate-300">
+              Handing someone access to your Amazon ad account takes trust. Everything here is set up to answer the exact questions you or your business partner will ask before moving forward.
+            </p>
+
+            <div class="mt-8 space-y-4">
+              <div class="slate-card rounded-2xl p-5">
+                <div class="flex items-center gap-2.5">
+                  <span class="rounded-md bg-cyanx/15 px-2.5 py-1 text-xs font-bold text-cyanx">The Numbers</span>
+                  <span class="text-sm font-semibold text-white">"What's our downside if this doesn't move the needle?"</span>
+                </div>
+                <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                  We start with a <strong class="text-white">free 30-Min Margin Diagnostic</strong> to find exact wasted ad spend before you pay a cent. If you decide to work together, it's a flat monthly fee with no long-term lock-in.
+                </p>
+              </div>
+
+              <div class="slate-card rounded-2xl p-5">
+                <div class="flex items-center gap-2.5">
+                  <span class="rounded-md bg-emeraldstat/15 px-2.5 py-1 text-xs font-bold text-emeraldstat">Your Time</span>
+                  <span class="text-sm font-semibold text-white">"Will managing a specialist eat up my week?"</span>
+                </div>
+                <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                  No long, unnecessary meetings. Every Friday you get a <strong class="text-white">5-minute Loom video</strong> and a 1-page ACoS, TACoS, and Net Profit summary. You stay in the loop in minutes, not hours.
+                </p>
+              </div>
+
+              <div class="slate-card rounded-2xl p-5">
+                <div class="flex items-center gap-2.5">
+                  <span class="rounded-md bg-orange-500/15 px-2.5 py-1 text-xs font-bold text-orange-400">Account Safety</span>
+                  <span class="text-sm font-semibold text-white">"How do we know you won't break what's already selling?"</span>
+                </div>
+                <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                  I never tear down working campaigns overnight. The first two weeks focus strictly on <strong class="text-white">cutting obvious wasted spend</strong> and pacing ads around your stock levels so your Page 1 rankings stay safe.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Ready-to-Forward Internal Approval Brief -->
+          <div class="reveal reveal-delay-1 lg:col-span-5">
+            <div class="rounded-3xl border border-cyanx/30 bg-gradient-to-b from-navy-800/90 to-navy-900 p-6 shadow-cyan-glow sm:p-8">
+              <div class="flex items-center justify-between gap-3 border-b border-white/10 pb-4">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-[0.18em] text-cyanx">Partner Tool</span>
+                  <h3 class="mt-1 font-display text-lg font-bold text-white">Quick Approval Brief</h3>
+                </div>
+                <span class="rounded-lg border border-white/10 bg-navy-950/70 px-2.5 py-1 text-[11px] font-medium text-slate-300">Slack / Email Ready</span>
+              </div>
+
+              <p class="mt-4 text-xs leading-relaxed text-slate-400">
+                Running this by a co-founder, partner, or brand manager? Copy this short summary and paste it straight into Slack or email.
+              </p>
+
+              <div id="approval-brief-text" class="mt-4 rounded-xl border border-white/[0.08] bg-navy-950/80 p-4 font-mono text-xs leading-relaxed text-slate-300">
+                <p class="font-bold text-white">Subject: Free Amazon PPC Margin Diagnostic (No lock-in)</p>
+                <p class="mt-2">Hey [Name],</p>
+                <p class="mt-2">I found a dedicated Amazon PPC specialist (Joseph Cervitillo) who focuses on cutting wasted ad spend and improving net margin instead of chasing vanity ROAS. On a recent Health &amp; Personal Care account, he brought ACoS down from 77.63% to 18.78% and more than doubled ad sales (+114%) while cutting spend by 48% in 20 days.</p>
+                <p class="mt-2">Why it's easy to test:</p>
+                <p>• Free 30-min Margin Diagnostic first to spot wasted spend before any commitment.<br>
+                • 100% direct hands-on management (no account handoffs).<br>
+                • Flat fee, month-to-month (no % of ad spend or 6-month lock-in).<br>
+                • Simple 1-page weekly PPC and profit scorecard.</p>
+                <p class="mt-2">Worth booking the free diagnostic this week to see how much wasted spend we can recover?</p>
+              </div>
+
+              <button id="copy-brief-btn" type="button" class="mt-5 flex w-full items-center justify-center gap-2 rounded-xl border border-cyanx/40 bg-cyanx/15 px-4 py-3 text-sm font-bold text-cyanx transition hover:bg-cyanx/25">
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span id="copy-brief-label">Copy Approval Brief to Clipboard</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 4: THE FRICTIONLESS OFFER ARCHITECTURE
+         ===================================================================== -->
+    <section id="offer" class="border-t border-white/[0.06] bg-navy-900/40 py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.22em] text-emeraldstat">Simple 3-Step Process</p>
+          <h2 class="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+            How We Work Together From Day One
+          </h2>
+          <p class="mt-4 text-base leading-relaxed text-slate-300">
+            You shouldn't have to commit thousands of dollars on blind faith. This 3-step setup lets you see the real numbers and verify my work before you scale.
+          </p>
+        </div>
+
+        <div class="mt-14 grid grid-cols-1 gap-6 lg:grid-cols-3">
+          <!-- Stage 1 -->
+          <div class="reveal slate-card relative flex flex-col justify-between rounded-2xl border-cyanx/40 p-7 shadow-cyan-glow">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="rounded-full bg-cyanx/15 px-3 py-1 text-xs font-bold uppercase tracking-wider text-cyanx">Step 1 • Free Audit</span>
+                <span class="text-xs font-semibold text-emeraldstat">$0 Commitment</span>
+              </div>
+              <h3 class="mt-5 font-display text-xl font-extrabold text-white">30-Min Margin &amp; Waste Diagnostic</h3>
+              <p class="mt-3 text-sm leading-relaxed text-slate-300">
+                Before we talk about working together, we look at your top 3 ad spend leaks, wasted impressions, and healthy ACoS/TACoS targets.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm text-slate-300">
+                <li class="flex items-start gap-2.5"><span class="text-cyanx">✓</span> Clear dollar estimate of recoverable ad waste</li>
+                <li class="flex items-start gap-2.5"><span class="text-cyanx">✓</span> SKU-level profit and rank check</li>
+                <li class="flex items-start gap-2.5"><span class="text-cyanx">✓</span> Yours to keep and use, even if we don't partner</li>
+              </ul>
+            </div>
+            <div class="mt-7 pt-5 border-t border-white/[0.08]">
+              <a href="#book-call" class="btn-orange-cta flex w-full items-center justify-center gap-2 rounded-xl py-3 text-sm font-bold text-white">
+                <span>Start With Step 1</span>
+                <span>»</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Stage 2 -->
+          <div class="reveal reveal-delay-1 slate-card flex flex-col justify-between rounded-2xl p-7">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="rounded-full bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-slate-200">Step 2 • Days 1 to 30</span>
+                <span class="text-xs font-semibold text-slate-400">Prove It First</span>
+              </div>
+              <h3 class="mt-5 font-display text-xl font-extrabold text-white">30-Day Cleanup &amp; Stabilization</h3>
+              <p class="mt-3 text-sm leading-relaxed text-slate-300">
+                I stop the bleeding right away without shocking your account or hurting the organic rank of your best-selling ASINs.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm text-slate-300">
+                <li class="flex items-start gap-2.5"><span class="text-emeraldstat">✓</span> Negative keyword and placement waste cleanup</li>
+                <li class="flex items-start gap-2.5"><span class="text-emeraldstat">✓</span> Clean Branded vs. Non-Branded separation</li>
+                <li class="flex items-start gap-2.5"><span class="text-emeraldstat">✓</span> Simple TACoS and profit tracking setup</li>
+              </ul>
+            </div>
+            <div class="mt-7 pt-5 border-t border-white/[0.08]">
+              <p class="text-xs font-medium text-slate-400">Goal: Recover enough wasted ad spend in 30 days to cover the fee.</p>
+            </div>
+          </div>
+
+          <!-- Stage 3 -->
+          <div class="reveal reveal-delay-2 slate-card flex flex-col justify-between rounded-2xl p-7">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="rounded-full bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-slate-200">Step 3 • Ongoing</span>
+                <span class="text-xs font-semibold text-slate-400">Month-to-Month</span>
+              </div>
+              <h3 class="mt-5 font-display text-xl font-extrabold text-white">Profitable Scale Partnership</h3>
+              <p class="mt-3 text-sm leading-relaxed text-slate-300">
+                Once your margins are protected, I shift that saved budget into high-intent non-branded keywords to grow your organic sales.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm text-slate-300">
+                <li class="flex items-start gap-2.5"><span class="text-emeraldstat">✓</span> Full SP, SB, and SD campaign management</li>
+                <li class="flex items-start gap-2.5"><span class="text-emeraldstat">✓</span> Ad pacing tied to your inventory levels</li>
+                <li class="flex items-start gap-2.5"><span class="text-emeraldstat">✓</span> Weekly 5-min Loom update and 1-page scorecard</li>
+              </ul>
+            </div>
+            <div class="mt-7 pt-5 border-t border-white/[0.08]">
+              <p class="text-xs font-medium text-slate-400">Cancel anytime with 14 days' notice. You keep 100% of your campaigns and data.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Risk-Reversal Guarantee Banner -->
+        <div class="reveal mt-10 rounded-2xl border border-emeraldstat/30 bg-gradient-to-r from-emeraldstat/10 via-navy-850 to-cyanx/10 p-6 sm:p-8">
+          <div class="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+            <div class="max-w-3xl">
+              <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-emeraldstat">
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+                <span>A Straightforward Promise</span>
+              </div>
+              <h3 class="mt-2 font-display text-xl font-bold text-white">If our 30-minute diagnostic doesn't find at least 15% in preventable ad waste or clear profit upside, I'll tell you straight and won't pitch you a retainer.</h3>
+            </div>
+            <a href="#book-call" class="shrink-0 rounded-full border border-emeraldstat/40 bg-emeraldstat/15 px-6 py-3 text-sm font-bold text-emeraldstat transition hover:bg-emeraldstat/25">
+              Claim Free Diagnostic »
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 5: INTERACTIVE MARGIN LEAK CALCULATOR (FOR CFO SIGN-OFF)
+         ===================================================================== -->
+    <section id="calculator" class="border-t border-white/[0.06] py-20 sm:py-24">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal slate-card rounded-3xl p-6 sm:p-10">
+          <div class="text-center">
+            <p class="text-xs font-bold uppercase tracking-[0.22em] text-cyanx">See the Cost of Waiting</p>
+            <h2 class="mt-2 font-display text-2xl font-extrabold text-white sm:text-3xl">
+              How Much Net Profit Is Your Ad Account Leaking Right Now?
+            </h2>
+            <p class="mx-auto mt-2.5 max-w-2xl text-sm text-slate-400">
+              In most Amazon accounts, 20% to 45% of monthly ad spend quietly leaks into search terms that don't convert, broad impressions, and unoptimized placements.
+            </p>
+          </div>
+
+          <div class="mt-10 grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
+            <!-- Sliders -->
+            <div class="space-y-6 lg:col-span-7">
+              <div>
+                <div class="flex items-center justify-between text-sm">
+                  <label for="ad-spend-slider" class="font-semibold text-slate-200">Monthly Amazon Ad Spend</label>
+                  <span id="ad-spend-display" class="font-display text-lg font-extrabold text-cyanx">$3,000</span>
+                </div>
+                <input id="ad-spend-slider" type="range" min="500" max="25000" step="250" value="3000" class="mt-3 w-full">
+                <div class="mt-1.5 flex justify-between text-[11px] text-slate-500">
+                  <span>$500/mo</span>
+                  <span>$12.5k/mo</span>
+                  <span>$25k/mo</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between text-sm">
+                  <label for="waste-pct-slider" class="font-semibold text-slate-200">Estimated Wasted Spend %</label>
+                  <span id="waste-pct-display" class="font-display text-lg font-extrabold text-coralstat">25%</span>
+                </div>
+                <input id="waste-pct-slider" type="range" min="10" max="50" step="1" value="25" class="mt-3 w-full">
+                <div class="mt-1.5 flex justify-between text-[11px] text-slate-500">
+                  <span>10% (Tight)</span>
+                  <span>25% (Avg. Account)</span>
+                  <span>50% (Severe Bleed)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Output -->
+            <div class="rounded-2xl border border-white/10 bg-navy-950/90 p-6 text-center lg:col-span-5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Recoverable Net Profit / Year</p>
+              <p id="annual-leak-display" class="mt-2 font-display text-4xl font-extrabold text-emeraldstat sm:text-5xl">$9,000</p>
+              <p class="mt-2 text-xs text-slate-400">
+                That's <span id="monthly-leak-display" class="font-bold text-coralstat">$750/mo</span> going straight out of your bottom line.
+              </p>
+              <a href="#book-call" class="btn-orange-cta mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl py-3 text-sm font-bold text-white">
+                <span>Find Your Exact Number</span>
+                <span>»</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 6: VERIFIED CLIENT OUTCOME (HEALTH & PERSONAL CARE)
+         ===================================================================== -->
+    <section id="proof" class="border-t border-white/[0.06] bg-navy-900/40 py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <div class="inline-flex items-center gap-2 rounded-full border border-emeraldstat/30 bg-emeraldstat/10 px-3.5 py-1 text-xs font-bold uppercase tracking-[0.18em] text-emeraldstat">
+            <span>Verified Amazon Ads Turnaround</span>
+          </div>
+          <h2 class="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+            Half the Ad Spend. More Than Double the Sales.
+          </h2>
+          <p class="mt-4 text-base leading-relaxed text-slate-300">
+            Real Seller Central campaign numbers from a <strong class="text-white">Health &amp; Personal Care</strong> client with a tight budget and zero room for wasted clicks. Here is their 22-day baseline compared to the first 20 days after optimization.
+          </p>
+        </div>
+
+        <!-- Main Verified Case Study Card -->
+        <div class="reveal mt-12 overflow-hidden rounded-3xl border border-cyanx/25 bg-gradient-to-b from-navy-800/80 to-navy-900/95 shadow-card-subtle">
+          <!-- Top Case Header -->
+          <div class="flex flex-col justify-between gap-4 border-b border-white/[0.08] bg-navy-950/60 px-6 py-5 sm:flex-row sm:items-center sm:px-8">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-cyanx">Client Category: Health &amp; Personal Care</span>
+              <h3 class="mt-1 font-display text-xl font-extrabold text-white">77.63% ACoS → 18.78% Profitable Scale in 20 Days</h3>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="rounded-full border border-coralstat/30 bg-coralstat/10 px-3 py-1 text-xs font-semibold text-coralstat">Before: Mar 10 to Mar 31, 2026</span>
+              <span class="text-slate-500">→</span>
+              <span class="rounded-full border border-emeraldstat/30 bg-emeraldstat/10 px-3 py-1 text-xs font-semibold text-emeraldstat">After: Apr 1 to Apr 20, 2026</span>
+            </div>
+          </div>
+
+          <!-- 4 Headline Impact KPIs -->
+          <div class="grid grid-cols-2 gap-px bg-white/[0.06] lg:grid-cols-4">
+            <div class="bg-navy-900/90 p-6">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">ACoS Slashed</p>
+              <p class="mt-2 font-display text-2xl font-extrabold text-emeraldstat sm:text-3xl">-58.85 pts</p>
+              <p class="mt-1 text-xs text-slate-400">77.63% → <strong class="text-white">18.78%</strong> (75.8% drop)</p>
+            </div>
+            <div class="bg-navy-900/90 p-6">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Ad Sales Growth</p>
+              <p class="mt-2 font-display text-2xl font-extrabold text-cyanx sm:text-3xl">+114.3%</p>
+              <p class="mt-1 text-xs text-slate-400">$153.65 → <strong class="text-white">$329.25</strong> (2.14x sales)</p>
+            </div>
+            <div class="bg-navy-900/90 p-6">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Ad Spend Cut</p>
+              <p class="mt-2 font-display text-2xl font-extrabold text-white sm:text-3xl">-48.2%</p>
+              <p class="mt-1 text-xs text-slate-400">$119.28 → <strong class="text-emeraldstat">$61.84</strong> saved</p>
+            </div>
+            <div class="bg-navy-900/90 p-6">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Return on Ad Spend</p>
+              <p class="mt-2 font-display text-2xl font-extrabold text-emeraldstat sm:text-3xl">5.32x ROAS</p>
+              <p class="mt-1 text-xs text-slate-400">Up from <strong class="text-coralstat">1.29x</strong> (+312% lift)</p>
+            </div>
+          </div>
+
+          <!-- Side-by-Side Before vs. After Breakdown + Narrative -->
+          <div class="grid grid-cols-1 gap-8 p-6 sm:p-8 lg:grid-cols-12">
+            <!-- Before vs After Table -->
+            <div class="lg:col-span-7">
+              <h4 class="font-display text-sm font-bold uppercase tracking-wider text-slate-300">Exact Campaign Performance Comparison</h4>
+              <div class="mt-4 overflow-x-auto rounded-2xl border border-white/[0.08] bg-navy-950/70">
+                <table class="w-full text-left text-sm">
+                  <thead>
+                    <tr class="border-b border-white/[0.08] text-xs uppercase tracking-wider text-slate-400">
+                      <th class="px-4 py-3.5 font-semibold">Metric</th>
+                      <th class="px-4 py-3.5 font-semibold text-coralstat">Before (Mar 10–31)</th>
+                      <th class="px-4 py-3.5 font-semibold text-emeraldstat">After (Apr 1–20)</th>
+                      <th class="px-4 py-3.5 font-semibold text-cyanx">Net Shift</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-white/[0.06] text-slate-200">
+                    <tr>
+                      <td class="px-4 py-3.5 font-medium text-white">Total Ad Cost</td>
+                      <td class="px-4 py-3.5 text-slate-400">$119.28</td>
+                      <td class="px-4 py-3.5 font-bold text-white">$61.84</td>
+                      <td class="px-4 py-3.5 font-semibold text-emeraldstat">-48.2% Spend</td>
+                    </tr>
+                    <tr>
+                      <td class="px-4 py-3.5 font-medium text-white">Attributed Sales</td>
+                      <td class="px-4 py-3.5 text-slate-400">$153.65</td>
+                      <td class="px-4 py-3.5 font-bold text-white">$329.25</td>
+                      <td class="px-4 py-3.5 font-semibold text-emeraldstat">+114.3% Sales</td>
+                    </tr>
+                    <tr>
+                      <td class="px-4 py-3.5 font-medium text-white">ACoS</td>
+                      <td class="px-4 py-3.5 font-semibold text-coralstat">77.63%</td>
+                      <td class="px-4 py-3.5 font-bold text-emeraldstat">18.78%</td>
+                      <td class="px-4 py-3.5 font-semibold text-emeraldstat">-58.85 pts</td>
+                    </tr>
+                    <tr>
+                      <td class="px-4 py-3.5 font-medium text-white">Impressions</td>
+                      <td class="px-4 py-3.5 text-slate-400">20,825</td>
+                      <td class="px-4 py-3.5 font-bold text-white">12,301</td>
+                      <td class="px-4 py-3.5 font-semibold text-cyanx">-40.9% Waste</td>
+                    </tr>
+                    <tr>
+                      <td class="px-4 py-3.5 font-medium text-white">Implied ROAS</td>
+                      <td class="px-4 py-3.5 text-coralstat">1.29x</td>
+                      <td class="px-4 py-3.5 font-bold text-emeraldstat">5.32x</td>
+                      <td class="px-4 py-3.5 font-semibold text-emeraldstat">4.1x Efficiency</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Risk -> Intervention -> Decision Takeaway -->
+            <div class="flex flex-col justify-between space-y-4 lg:col-span-5">
+              <div class="rounded-2xl border border-coralstat/20 bg-coralstat/[0.05] p-4">
+                <p class="text-xs font-bold uppercase tracking-wider text-coralstat">1. The Problem</p>
+                <p class="mt-1.5 text-sm leading-relaxed text-slate-300">
+                  Campaigns were getting <strong class="text-white">20,825 broad, low-intent impressions</strong> at a rough <strong class="text-coralstat">77.63% ACoS</strong>. They were spending $119.28 just to bring in $153.65 in sales, which wiped out product margin.
+                </p>
+              </div>
+
+              <div class="rounded-2xl border border-cyanx/20 bg-cyanx/[0.05] p-4">
+                <p class="text-xs font-bold uppercase tracking-wider text-cyanx">2. What We Changed</p>
+                <p class="mt-1.5 text-sm leading-relaxed text-slate-300">
+                  Instead of shutting ads off and killing momentum, I trimmed <strong class="text-white">40.9% of wasted impressions</strong> using negative keywords, tighter bids, and shifting budget strictly to buyer search terms that actually convert.
+                </p>
+              </div>
+
+              <div class="rounded-2xl border border-emeraldstat/25 bg-emeraldstat/[0.06] p-4">
+                <p class="text-xs font-bold uppercase tracking-wider text-emeraldstat">3. The Result</p>
+                <p class="mt-1.5 text-sm leading-relaxed text-slate-200">
+                  Cutting waste doesn't have to shrink sales. In 20 days, the brand spent <strong class="text-white">48% less</strong>, made <strong class="text-white">2.14x more in ad sales</strong>, and brought ACoS down to a healthy <strong class="text-emeraldstat">18.78%</strong>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 7: CALENDLY BOOKING SECTION (REPLACES OLD CTA / CONTACT FORM)
+         ===================================================================== -->
+    <section id="book-call" class="relative overflow-hidden border-t border-white/[0.08] py-20 sm:py-28">
+      <!-- Subtle Background Glow -->
+      <div class="pointer-events-none absolute -bottom-24 left-1/2 h-96 w-[40rem] -translate-x-1/2 rounded-full bg-orange-500/10 blur-3xl"></div>
+
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 items-start gap-10 lg:grid-cols-12">
+
+          <!-- Left Column: Zero-Pressure Call Expectations -->
+          <div class="reveal lg:col-span-5">
+            <div class="inline-flex items-center gap-2 rounded-full border border-orange-500/30 bg-orange-500/10 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-orange-400">
+              <span class="h-2 w-2 rounded-full bg-orange-400 animate-pulse"></span>
+              <span>Next Step</span>
+            </div>
+
+            <h2 class="mt-4 font-display text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
+              Book Your 30-Min Amazon Margin Diagnostic
+            </h2>
+
+            <p class="mt-4 text-base leading-relaxed text-slate-300">
+              Pick a time that works for you. No scripted sales pitch and no pushy sales reps. Just a focused 30-minute working call directly with Joseph.
+            </p>
+
+            <!-- What Happens on the Call -->
+            <div class="mt-8 space-y-4">
+              <div class="flex items-start gap-3.5">
+                <div class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-cyanx/30 bg-cyanx/10 text-xs font-extrabold text-cyanx">1</div>
+                <div>
+                  <h3 class="font-display text-sm font-bold text-white">Spot Immediate Ad Waste</h3>
+                  <p class="mt-1 text-xs leading-relaxed text-slate-400">We look at your current TACoS, margin targets, and your top 2 or 3 Hero ASINs.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-cyanx/30 bg-cyanx/10 text-xs font-extrabold text-cyanx">2</div>
+                <div>
+                  <h3 class="font-display text-sm font-bold text-white">Get Your "Fix This First" Plan</h3>
+                  <p class="mt-1 text-xs leading-relaxed text-slate-400">You walk away with a clear list of fixes you can run in-house or share with your team.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-cyanx/30 bg-cyanx/10 text-xs font-extrabold text-cyanx">3</div>
+                <div>
+                  <h3 class="font-display text-sm font-bold text-white">Honest Fit Check</h3>
+                  <p class="mt-1 text-xs leading-relaxed text-slate-400">If I can't clearly improve your current margins, I'll tell you directly. Zero pressure.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Qualification Note -->
+            <div class="mt-8 rounded-2xl border border-white/[0.08] bg-navy-850/70 p-4">
+              <p class="text-xs font-semibold text-white">Best fit for:</p>
+              <p class="mt-1 text-xs leading-relaxed text-slate-400">
+                Growing Amazon FBA or FBM brands spending $500 to $25k/mo on ads who want <strong class="text-slate-200">cleaner margins, less wasted spend, and direct hands-on management</strong> with clear weekly numbers.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Calendly Booking Embed Container -->
+          <div class="reveal reveal-delay-1 lg:col-span-7">
+            <div class="overflow-hidden rounded-3xl border border-cyanx/30 bg-navy-850/90 shadow-2xl">
+              <!-- Top Window Bar -->
+              <div class="flex items-center justify-between border-b border-white/[0.08] bg-navy-900/90 px-5 py-3.5">
+                <div class="flex items-center gap-2">
+                  <span class="h-2.5 w-2.5 rounded-full bg-emeraldstat"></span>
+                  <span class="font-display text-xs font-bold tracking-wide text-white">Live Calendar • 30-Min Margin Diagnostic</span>
+                </div>
+                <a href="https://calendly.com/cervitillo-jv/30min" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold text-cyanx transition hover:underline">
+                  Open in New Tab ↗
+                </a>
+              </div>
+
+              <!-- Live Calendly Mount Point -->
+              <div id="calendly-embed-wrapper" class="relative min-h-[660px] w-full bg-navy-850">
+                <div class="calendly-inline-widget" data-url="https://calendly.com/cervitillo-jv/30min?hide_gdpr_banner=1&background_color=0f172a&text_color=e2e8f0&primary_color=ff5e00" style="min-width:320px;height:660px;"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="border-t border-white/[0.08] bg-navy-950 py-10">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6 lg:px-8">
+      <div class="flex items-center gap-3">
+        <span class="font-display text-sm font-extrabold tracking-wider text-white">JV <span class="text-cyanx">• 集中</span></span>
+        <span class="text-xs text-slate-500">Joseph Vincent Cervitillo | Dedicated Amazon PPC &amp; Margin Specialist</span>
+      </div>
+      <p class="text-xs text-slate-500">&copy; <span id="year"></span> Joseph Vincent Cervitillo. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       INTERACTIVE SCRIPTS (CALCULATOR, APPROVAL BRIEF, UX)
+       ===================================================================== -->
+  <script>
+    // =========================================================================
+    // 1. MOBILE NAVIGATION TOGGLE
+    // =========================================================================
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden', !isHidden);
+      iconClose.classList.toggle('hidden', isHidden);
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // =========================================================================
+    // 2. INTERACTIVE MARGIN LEAK CALCULATOR
+    // =========================================================================
+    const adSpendSlider = document.getElementById('ad-spend-slider');
+    const wastePctSlider = document.getElementById('waste-pct-slider');
+    const adSpendDisplay = document.getElementById('ad-spend-display');
+    const wastePctDisplay = document.getElementById('waste-pct-display');
+    const monthlyLeakDisplay = document.getElementById('monthly-leak-display');
+    const annualLeakDisplay = document.getElementById('annual-leak-display');
+
+    function updateLeakCalculator() {
+      const monthlySpend = Number(adSpendSlider.value);
+      const wastePct = Number(wastePctSlider.value);
+      const monthlyLeak = Math.round(monthlySpend * (wastePct / 100));
+      const annualLeak = monthlyLeak * 12;
+
+      adSpendDisplay.textContent = `$${monthlySpend.toLocaleString()}`;
+      wastePctDisplay.textContent = `${wastePct}%`;
+      monthlyLeakDisplay.textContent = `$${monthlyLeak.toLocaleString()}/mo`;
+      annualLeakDisplay.textContent = `$${annualLeak.toLocaleString()}`;
+    }
+
+    adSpendSlider.addEventListener('input', updateLeakCalculator);
+    wastePctSlider.addEventListener('input', updateLeakCalculator);
+    updateLeakCalculator();
+
+    // =========================================================================
+    // 3. COPY INTERNAL APPROVAL BRIEF TO CLIPBOARD (WITH IFRAME FALLBACK)
+    // =========================================================================
+    const copyBtn = document.getElementById('copy-brief-btn');
+    const copyLabel = document.getElementById('copy-brief-label');
+    const briefEl = document.getElementById('approval-brief-text');
+
+    copyBtn.addEventListener('click', () => {
+      const text = briefEl.innerText.trim();
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+
+      let copied = false;
+      try {
+        copied = document.execCommand('copy');
+      } catch (err) {
+        copied = false;
+      }
+      document.body.removeChild(textarea);
+
+      if (copied) {
+        copyLabel.textContent = '✓ Copied! Ready to paste in Slack or Email';
+        setTimeout(() => {
+          copyLabel.textContent = 'Copy Approval Brief to Clipboard';
+        }, 2800);
+      } else {
+        copyLabel.textContent = 'Select & copy text above';
+      }
+    });
+
+    // =========================================================================
+    // 5. LOCAL PORTRAIT PREVIEW (FOR QUICK TESTING)
+    // =========================================================================
+    const portraitInput = document.getElementById('portrait-upload');
+    const heroPortrait = document.getElementById('hero-portrait');
+    const portraitFallback = document.getElementById('portrait-fallback');
+
+    portraitInput.addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        heroPortrait.src = ev.target.result;
+        heroPortrait.classList.remove('hidden');
+        portraitFallback.classList.add('hidden');
+      };
+      reader.readAsDataURL(file);
+    });
+
+    // =========================================================================
+    // 6. SCROLL REVEAL OBSERVER & FOOTER YEAR
+    // =========================================================================
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
